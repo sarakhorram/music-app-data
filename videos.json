@@ -1,0 +1,54 @@
+{
+  "videos": [
+    {
+      "title": "Music Clip 1",
+      "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+      "coverUrl": "https://picsum.photos/400/600?1"
+    },
+    {
+      "title": "Music Clip 2",
+      "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+      "coverUrl": "https://picsum.photos/400/600?2"
+    },
+    {
+      "title": "Music Clip 3",
+      "videoUrl": "https://download.samplelib.com/mp4/sample-5s.mp4",
+      "coverUrl": "https://picsum.photos/400/600?3"
+    },
+    {
+      "title": "Music Clip 4",
+      "videoUrl": "https://download.samplelib.com/mp4/sample-10s.mp4",
+      "coverUrl": "https://picsum.photos/400/600?4"
+    },
+    {
+      "title": "Music Clip 5",
+      "videoUrl": "https://download.samplelib.com/mp4/sample-15s.mp4",
+      "coverUrl": "https://picsum.photos/400/600?5"
+    },
+    {
+      "title": "Music Clip 6",
+      "videoUrl": "https://download.samplelib.com/mp4/sample-20s.mp4",
+      "coverUrl": "https://picsum.photos/400/600?6"
+    },
+    {
+      "title": "Music Clip 7",
+      "videoUrl": "https://download.samplelib.com/mp4/sample-30s.mp4",
+      "coverUrl": "https://picsum.photos/400/600?7"
+    },
+    {
+      "title": "Music Clip 8",
+      "videoUrl": "https://filesamples.com/samples/video/mp4/sample_640x360.mp4",
+      "coverUrl": "https://picsum.photos/400/600?8"
+    },
+    {
+      "title": "Music Clip 9",
+      "videoUrl": "https://filesamples.com/samples/video/mp4/sample_960x400.mp4",
+      "coverUrl": "https://picsum.photos/400/600?9"
+    },
+    {
+      "title": "Music Clip 10",
+      "videoUrl": "https://filesamples.com/samples/video/mp4/sample_1280x720.mp4",
+      "coverUrl": "https://picsum.photos/400/600?10"
+    }
+  ]
+}
